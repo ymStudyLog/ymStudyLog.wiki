@@ -1,4 +1,4 @@
-## Welcome to the ymStudyLog wiki
+## Commit Convention wiki
 This page contains commit convention when you using 'git commit -m "some-commit-message-example"' command line in your terminal.
 (please copy and use the text lines below.)
 
